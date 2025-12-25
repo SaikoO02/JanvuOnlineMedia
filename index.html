@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="header__inner">
+          <button class="header__burger" aria-label="Меню">
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+          </button>
+          <nav class="menu">
+            <a href="index.html">О нас</a>
+            <a href="#" class="menu__format-link">
+              Формат
+              <div class="format-modal" id="formatModal">
+                <div class="format-modal__content">
+                  <div class="format-modal__categories">
+                    <a href="#" class="format-modal__category">Мифы</a>
+                    <a href="legends.html" class="format-modal__category">Легенды</a>
+                    <a href="#" class="format-modal__category">Суеверия</a>
+                    <a href="#" class="format-modal__category">Спец
+                        проекты</a>
+                  </div>
+                </div>
+              </div>
+            </a>
+            <a href="#">Тесты</a>
+            <a href="#">Таймлайн</a>
+          </nav>
+      
+          <div class="logo">
+            <a href="index.html">
+              <img src="photo/logo.svg" alt="Логотип">
+            </a>
+          </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero__content">
+            <div class="hero__left">
+                <h1 class="hero__title">маски</br> японии</h1>
+            </div>
+            <div class="hero__right">
+                <p class="hero__text-top">マスク *</p>
+                <p class="hero__text-bottom">* маски</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="about__content">
+            <div class="about__left">
+                <h2 class="about__title">Кто мы?</h2>
+                <p class="about__text">Онлайн медиа о японских масках — это платформа, где древние легенды, боги и духи японской мифологии оживают через статьи и визуальные материалы.</p>
+                <p class="about__text-secondary">Мы стремимся рассказывать японские легенды и мифы в современном стиле с глубоким уважением к истории.</p>
+            </div>
+            <div class="about__right">
+                <img src="photo/Demon_1.svg" alt="Изображение" class="about__image">
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="features__content">
+            <h2 class="features__title">преимущества</h2>
+            <div class="features__list">
+                <div class="features__item-wrapper">
+                    <div class="features__number">{ 1 }</div>
+                    <div class="features__item">
+                        <h3 class="features__item-title">Разноформатность</h3>
+                        <p class="features__item-text">Разный набор форматов помогает пользователю глубже погрузиться в мир японской мифологии, делая восприятие информации более насыщенным и разнообразным.
+                        </p>
+                    </div>
+                </div>
+                <div class="features__item-wrapper">
+                    <div class="features__number">{ 2 }</div>
+                    <div class="features__item">
+                        <h3 class="features__item-title">Доступность повествования</h3>
+                        <p class="features__item-text">Информация подаётся в понятном и увлекательном формате, что привлекает широкий круг пользователей: от новичков до знатоков мифологии.</p>
+                    </div>
+                </div>
+                <div class="features__item-wrapper">
+                    <div class="features__number">{ 3 }</div>
+                    <div class="features__item">
+                        <h3 class="features__item-title">Образовательная</br>
+                            и игровая ценность</h3>
+                        <p class="features__item-text">Янву не только информирует, но и вдохновляет, мотивируя изучать культуру Японии.</p>
+                    </div>
+                </div>
+                <div class="features__item-wrapper">
+                    <div class="features__number">{ 4 }</div>
+                    <div class="features__item">
+                        <h3 class="features__item-title">Взаимодействие с пользователем</h3>
+                        <p class="features__item-text">Взаимодействие с пользователем через тесты и формы обратной связи, которое даёт ощущение причастности к комьюнити.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="images">
+        <div class="images__content">
+            <h2 class="images__title">Разделы</h2>
+            <div class="images__list">
+                <div class="images__item-wrapper">
+                    <div class="images__text">Истории, описывающие древнюю 
+                        народную мифологию. Сюжеты 
+                        повествуют о сотворении мира, 
+                        происхождении культуры и государства, 
+                        а также о богах и героях.</div>
+                    <div class="images__item">
+                        <img src="photo/mask3.png" alt="Изображение 1" class="images__image-1">
+                    </div>
+                    <p class="images__caption">мифы</p>
+                </div>
+                <div class="images__item-wrapper">
+                    <div class="images__text">Сюжеты основаны на исторических событиях или реальных личностях с использованием преувеличений и вымышленных элементов.
+                    </div>
+                    <div class="images__item">
+                        <img src="photo/mask2.png" alt="Изображение 2" class="images__image-2">
+                    </div>
+                    <p class="images__caption">легенды</p>
+                </div>
+                <div class="images__item-wrapper">
+                    <div class="images__text">Какие существуют японские суеверия 
+                        и как они связаны</br>с культурой, мифами 
+                    </br>и традиционными масками.</div>
+                    <div class="images__item">
+                        <img src="photo/mask1.png" alt="Изображение 3" class="images__image-3">
+                    </div>
+                    <p class="images__caption">суеверия</p>
+                </div>
+                <div class="images__item-wrapper">
+                    <div class="images__text">Статьи, связанные с сюжетами 
+                    </br>и персонажами японских мифов, 
+                        цель которых — развлечь читателя.</div>
+                    <div class="images__item">
+                        <img src="photo/mask4.png" alt="Изображение 4" class="images__image-4">
+                    </div>
+                    <p class="images__caption">лонгриды</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="new-section">
+        <div class="new-section__content">
+            <h2 class="new-section__title">тесты</h2>
+            <div class="new-section__blocks">
+                <div class="new-section__block new-section__block--left">
+                    <div class="new-section__left-top">тёмная тема</div>
+                    <h3 class="new-section__left-title">театральные</br>миры</h3>
+                    <div class="new-section__left-image-wrapper">
+                        <img src="photo/MASK1LEFT.svg" alt="Изображение" class="new-section__left-image">
+                    </div>
+                    <p class="new-section__left-description">Какой вы злой дух из японской мифологии на примере масок Ханья, Они, Каппа, Кицуен, Онрё</p>
+                </div>
+                <div class="new-section__block new-section__block--right">
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask01.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Театральные миры</a>
+                    </div>
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask02.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Материалы изготовления</a>
+                    </div>
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask03.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Знаменитые лики</a>
+                    </div>
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask04.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Эмоции характера</a>
+                    </div>
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask05.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Духи люди</a>
+                    </div>
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask06.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Маски-трансформеры</a>
+                    </div>
+                    <div class="new-section__item-wrapper new-section__item-wrapper--transparent">
+                        <div class="new-section__item">
+                            <img src="photo/mask07.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Кнопка 7</a>
+                    </div>
+                    <div class="new-section__item-wrapper new-section__item-wrapper--transparent">
+                        <div class="new-section__item">
+                            <img src="photo/mask08.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Кнопка 8</a>
+                    </div>
+                    <div class="new-section__item-wrapper new-section__item-wrapper--transparent">
+                        <div class="new-section__item">
+                            <img src="photo/mask09.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Кнопка 9</a>
+                    </div>
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask07.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Лики тинств</a>
+                    </div>
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask08.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Духи животные</a>
+                    </div>
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask09.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Хранители легенд</a>
+                    </div>
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask10.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Миры норё</a>
+                    </div>
+                    <div class="new-section__item-wrapper">
+                        <div class="new-section__item">
+                            <img src="photo/mask11.svg" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">За ширмой 
+                            образов</a>
+                    </div>
+                    <div class="new-section__item-wrapper new-section__item-wrapper--transparent">
+                        <div class="new-section__item">
+                            <img src="photo/mask3.png" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Кнопка 15</a>
+                    </div>
+                    <div class="new-section__item-wrapper new-section__item-wrapper--transparent">
+                        <div class="new-section__item">
+                            <img src="photo/mask4.png" alt="Изображение" class="new-section__image">
+                        </div>
+                        <a href="#" class="new-section__button">Кнопка 16</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="circle-section">
+        <div class="circle-section__content">
+            <div class="circle-section__left">
+                <h2 class="circle-section__title">таймлайн</h2>
+            </div>
+            <div class="circle-section__center">
+                <div class="circle-section__circle">
+                    <div class="circle-section__image-wrapper circle-section__image-wrapper--1">
+                        <img src="photo/mask1.png" alt="Изображение" class="circle-section__image">
+                    </div>
+                    <div class="circle-section__image-wrapper circle-section__image-wrapper--2">
+                        <img src="photo/mask2.png" alt="Изображение" class="circle-section__image">
+                    </div>
+                    <div class="circle-section__image-wrapper circle-section__image-wrapper--3">
+                        <img src="photo/mask3.png" alt="Изображение" class="circle-section__image">
+                    </div>
+                    <div class="circle-section__image-wrapper circle-section__image-wrapper--4">
+                        <img src="photo/mask4.png" alt="Изображение" class="circle-section__image">
+                    </div>
+                    <div class="circle-section__image-wrapper circle-section__image-wrapper--5">
+                        <img src="photo/mask1.png" alt="Изображение" class="circle-section__image">
+                    </div>
+                    <div class="circle-section__image-wrapper circle-section__image-wrapper--6">
+                        <img src="photo/mask2.png" alt="Изображение" class="circle-section__image">
+                    </div>
+                    <div class="circle-section__image-wrapper circle-section__image-wrapper--7">
+                        <img src="photo/mask3.png" alt="Изображение" class="circle-section__image">
+                    </div>
+                    <div class="circle-section__image-wrapper circle-section__image-wrapper--8">
+                        <img src="photo/mask4.png" alt="Изображение" class="circle-section__image">
+                    </div>
+                </div>
+            </div>
+            <div class="circle-section__right">
+                <a href="#" class="circle-section__button">VI век</a>
+                <a href="#" class="circle-section__button">VII век</a>
+                <a href="#" class="circle-section__button">VIII век</a>
+                <a href="#" class="circle-section__button">IX век</a>
+                <a href="#" class="circle-section__button">X век</a>
+                <a href="#" class="circle-section__button">XI век</a>
+                <a href="#" class="circle-section__button">XII век</a>
+                <a href="#" class="circle-section__button">XIII век</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <div class="form-section__content">
+            <h2 class="form-section__title">Заметили неточность?</br>
+                Сообщите нам об этом </h2>
+            <div class="form-section__form">
+                <div class="form-section__block">Мы стремимся создавать максимально достоверный и качественный контент, 
+                    поэтому, если вы нашли ошибку 
+                    в тексте, то сообщите нам об этом 
+                    на&nbsp;почту yanwu@mail.ru.
+                    
+                </br>Таким образом вы помогаете нам стать лушче ♡</div>
+                <input type="text" placeholder="Введите текст сообщения" class="form-section__input">
+                <button class="form-section__button">ОТПРАВИТЬ</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__content">
+            <div class="footer__left">
+                <p class="footer__address">г. Нижний Новгород, ул. Большая печёрская, 25/12</p>
+            </div>
+            <div class="footer__center">
+                <h3 class="footer__title">разработчики</h3>
+                <div class="footer__developers">
+                    <p class="footer__developer">Оболдина дарья</p>
+                    <p class="footer__developer">Ильина алёна</p>
+                    <p class="footer__developer">черемисинова Екатерина</p>
+                </div>
+            </div>
+            <div class="footer__right">
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link">
+                        <img src="photo/VK.svg" alt="Соц сеть 1" class="footer__social-icon">
+                    </a>
+                    <a href="#" class="footer__social-link">
+                        <img src="photo/TG.svg" alt="Соц сеть 2" class="footer__social-icon">
+                    </a>
+                </div>
+                <div class="footer__logos">
+                    <img src="photo/CF.svg" alt="Логотип" class="footer__logo">
+                    <img src="photo/HSE.svg" alt="Логотип" class="footer__logo footer__logo--large">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+      <script src="script.js"></script>
+</body>
+</html>
